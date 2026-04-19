@@ -1,0 +1,26 @@
+[
+    {
+        "timestamp": "2026-04-18 20:21:14",
+        "url": "https://www.google.com",
+        "status_code": 200,
+        "latency": 0.5095,
+        "error": null,
+        "status": "SUCCESS"
+    },
+    {
+        "timestamp": "2026-04-18 20:21:15",
+        "url": "https://www.github.com",
+        "status_code": 200,
+        "latency": 0.9475,
+        "error": null,
+        "status": "SUCCESS"
+    },
+    {
+        "timestamp": "2026-04-18 20:21:16",
+        "url": "https://thiswebsitedoesnotexist.com",
+        "status_code": null,
+        "latency": 0.0,
+        "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+        "status": "FAILURE"
+    }
+]
